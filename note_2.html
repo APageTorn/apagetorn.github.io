@@ -114,12 +114,23 @@
       color: #b794f4;
     }
 
-  .right-image {
-    float: right;
-    max-width: 25%;
-    height: auto;
-    margin: 0 0 15px 20px;
-  }
+    .right-image {
+      float: right;
+      max-width: 25%;
+      height: auto;
+      margin: 0 0 15px 20px;
+    }
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch; /* smooth momentum scroll on iOS */
+    }
+
+    .table-scroll table {
+      border-collapse: collapse;
+      min-width: 100%; /* optional: stretches table to full wrapper width if narrow */
+    }
+
 
 
     </style>
@@ -152,97 +163,100 @@
         belongs to. Each tree has associated with it a number, color, energy, element, verb and shape.
     </p>
     <p class="handwritten-note">
-        *Note: the verb, shape and direction are a work in progress and do not always apply. I believe the developers were
+        *Note: the verb, shape and direction are a work in progress and do not always apply. I believe the developers
+        were
         given them as suggestions and some used them and some did not. --I. W.
     </p>
-    <table>
-        <tr>
-            <th><strong>Number</strong></th>
-            <th>0</th>
-            <th>1</th>
-            <th>2</th>
-            <th>3</th>
-            <th>4</th>
-            <th>5</th>
-            <th>6</th>
-        </tr>
-        <tr>
-            <td><strong>Color</strong></td>
-            <td>White</td>
-            <td>Yellow</td>
-            <td>Green</td>
-            <td>Blue</td>
-            <td>Violet</td>
-            <td>Red</td>
-            <td>Orange</td>
+    <div class="table-scroll">
+        <table>
+            <tr>
+                <th><strong>Number</strong></th>
+                <th>0</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+            </tr>
+            <tr>
+                <td><strong>Color</strong></td>
+                <td>White</td>
+                <td>Yellow</td>
+                <td>Green</td>
+                <td>Blue</td>
+                <td>Violet</td>
+                <td>Red</td>
+                <td>Orange</td>
 
-        </tr>
-        <tr>
-            <td><strong>Energy</strong></td>
-            <td>Light</td>
-            <td>Sound</td>
-            <td>Force</td>
-            <td>Temperature</td>
-            <td>Electricity</td>
-            <td>Chemistry</td>
-            <td>Mass or Momentum</td>
+            </tr>
+            <tr>
+                <td><strong>Energy</strong></td>
+                <td>Light</td>
+                <td>Sound</td>
+                <td>Force</td>
+                <td>Temperature</td>
+                <td>Electricity</td>
+                <td>Chemistry</td>
+                <td>Mass or Momentum</td>
 
-        </tr>
-        <tr>
-            <td><strong>Element</strong></td>
-            <td>Light</td>
-            <td>Air</td>
-            <td>Earth</td>
-            <td>Water</td>
-            <td>Lightning</td>
-            <td>Fire</td>
-            <td>Speed</td>
+            </tr>
+            <tr>
+                <td><strong>Element</strong></td>
+                <td>Light</td>
+                <td>Air</td>
+                <td>Earth</td>
+                <td>Water</td>
+                <td>Lightning</td>
+                <td>Fire</td>
+                <td>Speed</td>
 
-        </tr>
-        <tr>
-            <td><strong>Sense</strong></td>
-            <td>Sight</td>
-            <td>Hearing</td>
-            <td>Touch</td>
-            <td>Thermoception</td>
-            <td>Magnetoreception</td>
-            <td>Taste/Smell</td>
-            <td>Balance</td>
-        </tr>
+            </tr>
+            <tr>
+                <td><strong>Sense</strong></td>
+                <td>Sight</td>
+                <td>Hearing</td>
+                <td>Touch</td>
+                <td>Thermoception</td>
+                <td>Magnetoreception</td>
+                <td>Taste/Smell</td>
+                <td>Balance</td>
+            </tr>
 
-        <tr>
-            <td><strong>Verb</strong></td>
-            <td>Hide</td>
-            <td>Reduce</td>
-            <td>Gather</td>
-            <td>Disperse</td>
-            <td>Apply</td>
-            <td>Increase</td>
-            <td>Unknown</td>
+            <tr>
+                <td><strong>Verb</strong></td>
+                <td>Hide</td>
+                <td>Reduce</td>
+                <td>Gather</td>
+                <td>Disperse</td>
+                <td>Apply</td>
+                <td>Increase</td>
+                <td>Unknown</td>
 
-        </tr>
-        <tr>
-            <td><strong>Shape</strong></td>
-            <td>Unknown</td>
-            <td>Sphere</td>
-            <td>Plane (wall)</td>
-            <td>Circle (floor)</td>>
-            <td>Line (lance)</td>
-            <td>Point</td>
-            <td>Unknown</td>
+            </tr>
+            <tr>
+                <td><strong>Shape</strong></td>
+                <td>Unknown</td>
+                <td>Sphere</td>
+                <td>Plane (wall)</td>
+                <td>Circle (floor)</td>
+                <td>Line (lance)</td>
+                <td>Point</td>
+                <td>Unknown</td>
 
-        </tr>
-        <tr>
-            <td><strong>Direction</strong></td>
-            <td>Unknown</td>
-            <td>Right</td>
-            <td>Up</td>
-            <td>Forward</td>
-            <td>Down</td>
-            <td>Left</td>
-            <td>Back</td>
-        </tr>
-    </table>
+            </tr>
+            <tr>
+                <td><strong>Direction</strong></td>
+                <td>Unknown</td>
+                <td>Right</td>
+                <td>Up</td>
+                <td>Forward</td>
+                <td>Down</td>
+                <td>Left</td>
+                <td>Back</td>
+            </tr>
+        </table>
+    </div>
 
     <div class="warning-note">
         <strong>FIELD NOTE ON TREE 6 :</strong><br>
