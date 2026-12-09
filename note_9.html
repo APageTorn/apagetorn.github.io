@@ -123,6 +123,18 @@
       color: #b794f4;
     }
 
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch; /* smooth momentum scroll on iOS */
+    }
+
+    .table-scroll table {
+      border-collapse: collapse;
+      min-width: 100%; /* optional: stretches table to full wrapper width if narrow */
+    }
+
+
 
 
     </style>
@@ -146,58 +158,61 @@
 
     <h2>Individual Interface</h2>
     <p>
-        Every Player had a individual interface. All current known Player species use an optical interface.  It is
+        Every Player had a individual interface. All current known Player species use an optical interface. It is
         unknown if another version exists.
     </p>
     <p>
-        The individual interface is activated by the player holding their eyes steady.  A blinking light appears at the
-        edge of their vision.  Using their hands, they can push this light to the center of their vision.  Once in the
+        The individual interface is activated by the player holding their eyes steady. A blinking light appears at the
+        edge of their vision. Using their hands, they can push this light to the center of their vision. Once in the
         center the light opens up into the interface.
     </p>
     <p>
-        There are many icons, which trigger functions and deeper icon menu choices.  In the center of the interface,
-        just left of center is a column of numbers.  The font the individual interface appears in is tied to the
+        There are many icons, which trigger functions and deeper icon menu choices. In the center of the interface,
+        just left of center is a column of numbers. The font the individual interface appears in is tied to the
         Player's tier, see <a href="note_3.html">Inscription Fonts</a>.
     </p>
     <p>
         The numbers are named from top to bottom, vitality, constitution, stamina, strength, agility, dexterity,
         intelligence and wisdom. The maximum value of these numbers is limited by tier.
     </p>
+
+    <div class="table-scroll">
         <table class="data-table">
-        <thead>
-        <tr>
-            <th>Tier</th>
-            <th>0</th>
-            <th>1</th>
-            <th>2</th>
-            <th>3</th>
-            <th>4</th>
-            <th>5</th>
-            <th>6</th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr>
-            <td>Max Attribute</td>
-            <td>6</td>
-            <td>36</td>
-            <td>216</td>
-            <td>1,296</td>
-            <td>7,776</td>
-            <td>46,656</td>
-            <td>279,936</td>
-        </tr>
-        </tbody>
-    </table>
+            <thead>
+            <tr>
+                <th>Tier</th>
+                <th>0</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Max Attribute</td>
+                <td>6</td>
+                <td>36</td>
+                <td>216</td>
+                <td>1,296</td>
+                <td>7,776</td>
+                <td>46,656</td>
+                <td>279,936</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
     <p>
         Most Tier four players never reach the limit. Although Tier five and six number are given here, matching the
         mathematical pattern, too few players have ever reached these tiers to confirm them.
     </p>
     <p>
-        Some attributes automatically increase with tier.  Intelligence values triple at each tier increase.  It is
+        Some attributes automatically increase with tier. Intelligence values triple at each tier increase. It is
         believed this mechanism is put into place to enable spell learning at the new tier even after the step increase
         in difficulty. If a Player has a 'real' attribute value that is higher than the max, it will be masked by the
-        max value, and the max will be used.  This high 'real' value is only revealed after an increase in tier.
+        max value, and the max will be used. This high 'real' value is only revealed after an increase in tier.
     </p>
 
 
@@ -243,55 +258,55 @@
             </tr>
         </table>
 
-    <p class="handwritten-note">
-        *Field Observation:  Wisdom may be a measure of how close a player is to the next tier.  For tier 0-4
-        wisdom has a minimum of the maximum of the tier below.  This observation does not hold for tier 5 and 6.
-        Tier 5 and 6 are well known to be test based tiers and not wisdom based. --V. K.
-    </p>
+        <p class="handwritten-note">
+            *Field Observation: Wisdom may be a measure of how close a player is to the next tier. For tier 0-4
+            wisdom has a minimum of the maximum of the tier below. This observation does not hold for tier 5 and 6.
+            Tier 5 and 6 are well known to be test based tiers and not wisdom based. --V. K.
+        </p>
     </div>
     <h2>Nanobot Attributes </h2>
-        <div class="pictogram-card">
-            <p>
-                The quick version of attribute definitions are accurate, but they are not precise. Game attributes
-                apply only to Game play. They do not apply to everyday life.  That line between the two is a fuzzy one
-                which moves at a Player increases tier.  A tier zero or one player will very rarely experience nanobot
-                assistance outside active battle, crafting or spell casting.  A tier six player receives the full
-                boost at all times even outside of the Game proper since their nanobots remain active.
-            </p>
-            <p>
-                Current theory that this sliding bar of assistance is the Game training Players to control those
-                boosts, so when a Player reaches tier six they don't accidentally destroy forks everytime they eat dinner.
-            </p>
-            <p>
-                Below is the nanobot version of the attributes.  The attributes have been reordered for clarity.
-            </p>
-            <p><strong>Stamina: </strong><br>
-                How much fatigue nanobots induce in the Player as payment for their use.
-            </p>
-            <p><strong>Vitality: </strong><br>
-                How quickly they remove the penalty fatigue induced in the Player as payment for their use. It
-                is also how much they will assist a player to recover from natural fatigue.
-            </p>
-            <p><strong>Strength: </strong><br>
-                How much assistance nanobots will give to a players actions.
-            </p>
-            <p><strong>Constitution: </strong><br>
-                How much assistance is deducted from an attacker. At higher tiers it is also how much resistance to
-                damage is given.
-            </p>
-            <p><strong>Agility: </strong><br>
-                How quickly nanobots respond to changing commands.
-            </p>
-            <p><strong>Dexterity: </strong><br>
-                How precise nanobots follow commands.
-            </p>
-            <p><strong>Intelligence: </strong><br>
-                How many repetitions are needed for nanobots to understand a new command from this Player.
-            </p>
-            <p><strong>Wisdom: </strong><br>
-                How well the Nanobots know the player.  This is a direct measure of how integrated a Player's body
-                nanobots are with the Player, and how well the Player is integrated with their nanobots.
-            </p>
+    <div class="pictogram-card">
+        <p>
+            The quick version of attribute definitions are accurate, but they are not precise. Game attributes
+            apply only to Game play. They do not apply to everyday life. That line between the two is a fuzzy one
+            which moves at a Player increases tier. A tier zero or one player will very rarely experience nanobot
+            assistance outside active battle, crafting or spell casting. A tier six player receives the full
+            boost at all times even outside of the Game proper since their nanobots remain active.
+        </p>
+        <p>
+            Current theory that this sliding bar of assistance is the Game training Players to control those
+            boosts, so when a Player reaches tier six they don't accidentally destroy forks everytime they eat dinner.
+        </p>
+        <p>
+            Below is the nanobot version of the attributes. The attributes have been reordered for clarity.
+        </p>
+        <p><strong>Stamina: </strong><br>
+            How much fatigue nanobots induce in the Player as payment for their use.
+        </p>
+        <p><strong>Vitality: </strong><br>
+            How quickly they remove the penalty fatigue induced in the Player as payment for their use. It
+            is also how much they will assist a player to recover from natural fatigue.
+        </p>
+        <p><strong>Strength: </strong><br>
+            How much assistance nanobots will give to a players actions.
+        </p>
+        <p><strong>Constitution: </strong><br>
+            How much assistance is deducted from an attacker. At higher tiers it is also how much resistance to
+            damage is given.
+        </p>
+        <p><strong>Agility: </strong><br>
+            How quickly nanobots respond to changing commands.
+        </p>
+        <p><strong>Dexterity: </strong><br>
+            How precise nanobots follow commands.
+        </p>
+        <p><strong>Intelligence: </strong><br>
+            How many repetitions are needed for nanobots to understand a new command from this Player.
+        </p>
+        <p><strong>Wisdom: </strong><br>
+            How well the Nanobots know the player. This is a direct measure of how integrated a Player's body
+            nanobots are with the Player, and how well the Player is integrated with their nanobots.
+        </p>
     </div>
 
 </div>
