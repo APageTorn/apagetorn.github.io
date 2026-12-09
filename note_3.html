@@ -114,6 +114,18 @@
       color: #b794f4;
     }
 
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch; /* smooth momentum scroll on iOS */
+    }
+
+    .table-scroll table {
+      border-collapse: collapse;
+      min-width: 100%; /* optional: stretches table to full wrapper width if narrow */
+    }
+
+
     </style>
 </head>
 <body>
@@ -135,7 +147,7 @@
 
     <h2>Inscription Fonts</h2>
     <p>
-        Throughout the underground structure are large inscriptions on the walls.  They can be engraved in stone,
+        Throughout the underground structure are large inscriptions on the walls. They can be engraved in stone,
         stamped in metal or painted on tile. These inscriptions are made up of no more than seven symbols each. These
         symbols represent the numbers zero through six.
     </p>
@@ -153,327 +165,331 @@
     </p>
 
     <table>
-    <tr>
-      <th>Tier</th>
-      <th>Name</th>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Latin</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>Roman</td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>Cuneiform</td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>Arabic</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>Polygon</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>Mosaic</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>Egyption</td>
-    </tr>
-  </table>
+        <tr>
+            <th>Tier</th>
+            <th>Name</th>
+        </tr>
+        <tr>
+            <td>0</td>
+            <td>Latin</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Roman</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Cuneiform</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Arabic</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Polygon</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Mosaic</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Egyption</td>
+        </tr>
+    </table>
 
-  <div class="warning-note">
-    <strong>COLOR :</strong><br>
-      Although not a font, the colors used to paint or fill symbols in complex inscriptions can also be interpreted as
-      a number.  The color has the value of magic tree it represents.  The color is included in the table below for
-      completeness.
-  </div>
+    <div class="warning-note">
+        <strong>COLOR :</strong><br>
+        Although not a font, the colors used to paint or fill symbols in complex inscriptions can also be interpreted as
+        a number. The color has the value of magic tree it represents. The color is included in the table below for
+        completeness.
+    </div>
 
 
-    <table>
-    <tr>
-      <th>Number</th>
-      <th>Color</th>
-      <th>Latin</th>
-      <th>Roman</th>
-      <th>Cuneiform</th>
-      <th>Arabic</th>
-      <th>Polygon</th>
-      <th>Mosaic</th>
-      <th>Egyption</th>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>White</td>
-      <td>Hash Mark</td>
-      <td>Over and Underlined X</td>
-      <td></td>
-      <td></td>
-      <td>Octagon</td>
-      <td>Circle</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>Yellow</td>
-      <td>Dot</td>
-      <td>Slash</td>
-      <td></td>
-      <td></td>
-      <td>Circle</td>
-      <td>Teardrop</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>Green</td>
-      <td>Dash</td>
-      <td>Inverted V</td>
-      <td></td>
-      <td></td>
-      <td>Oval</td>
-      <td>Rounded Diamond</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>Blue</td>
-      <td>Inverted Y</td>
-      <td>Backward N</td>
-      <td></td>
-      <td></td>
-      <td>Upward Pointing Triangle</td>
-      <td>Three Pointed Star</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>Purple</td>
-      <td>X</td>
-      <td>W</td>
-      <td></td>
-      <td></td>
-      <td>Square</td>
-      <td>Four Pointed star</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>Red</td>
-      <td>Double Crossed T</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Pentagon</td>
-      <td>Five Pointed Star</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>Orange</td>
-      <td>Asterisk</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Hexagon</td>
-      <td>Six Pointed Star</td>
-      <td></td>
-    </tr>
-  </table>
+    <div class="table-scroll">
+        <table>
+            <tr>
+                <th>Number</th>
+                <th>Color</th>
+                <th>Latin</th>
+                <th>Roman</th>
+                <th>Cuneiform</th>
+                <th>Arabic</th>
+                <th>Polygon</th>
+                <th>Mosaic</th>
+                <th>Egyption</th>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>White</td>
+                <td>Hash Mark</td>
+                <td>Over and Underlined X</td>
+                <td></td>
+                <td></td>
+                <td>Octagon</td>
+                <td>Circle</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Yellow</td>
+                <td>Dot</td>
+                <td>Slash</td>
+                <td></td>
+                <td></td>
+                <td>Circle</td>
+                <td>Teardrop</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Green</td>
+                <td>Dash</td>
+                <td>Inverted V</td>
+                <td></td>
+                <td></td>
+                <td>Oval</td>
+                <td>Rounded Diamond</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Blue</td>
+                <td>Inverted Y</td>
+                <td>Backward N</td>
+                <td></td>
+                <td></td>
+                <td>Upward Pointing Triangle</td>
+                <td>Three Pointed Star</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Purple</td>
+                <td>X</td>
+                <td>W</td>
+                <td></td>
+                <td></td>
+                <td>Square</td>
+                <td>Four Pointed star</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Red</td>
+                <td>Double Crossed T</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>Pentagon</td>
+                <td>Five Pointed Star</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Orange</td>
+                <td>Asterisk</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>Hexagon</td>
+                <td>Six Pointed Star</td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
 
     <h2>Higher Values</h2>
     <p>
         Numbers higher than six are written with a combination of the existing symbols. Reading left to right, if the
         next digit is the same or larger the two numbers are multiplied. If the number is smaller, that number is
-        added. Each increasing and decreasing set of numbers is a chunk. Each chunk is computed first before multiplication
-        or addition is done between chunks. Multiplication is done first, with the addition second. A zero forces the switch from multiplication to addition and ends the chunk.
+        added. Each increasing and decreasing set of numbers is a chunk. Each chunk is computed first before
+        multiplication
+        or addition is done between chunks. Multiplication is done first, with the addition second. A zero forces the
+        switch from multiplication to addition and ends the chunk.
     </p>
     <table>
-    <tr>
-      <th>Earth Standard</th>
-      <th>Structure Version</th>
-        <th>Math</th>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>=0</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>1</td>
-      <td>=1</td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>2</td>
-      <td>=2</td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>3</td>
-      <td>=3</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>4</td>
-      <td>=4</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>5</td>
-      <td>=5</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>6</td>
-      <td>=6</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>61</td>
-      <td>=6+1</td>
-    </tr>
-    <tr>
-      <td>8</td>
-      <td>62</td>
-      <td>=6+2</td>
-    </tr>
-    <tr>
-      <td>9</td>
-      <td>63</td>
-      <td>=6+3</td>
-    </tr>
-    <tr>
-      <td>10</td>
-      <td>64</td>
-      <td>=6+4</td>
-    </tr>
-    <tr>
-      <td>11</td>
-      <td>65</td>
-      <td>=6+5</td>
-    </tr>
-    <tr>
-      <td>12</td>
-      <td>26</td>
-      <td>=2*6</td>
-    </tr>
-    <tr>
-      <td>13</td>
-      <td>261</td>
-      <td>=(2*6)+1</td>
-    </tr>
-    <tr>
-      <td>17</td>
-      <td>265</td>
-      <td>=(2*6)+5</td>
-    </tr>
-    <tr>
-      <td>18</td>
-      <td>36</td>
-      <td>=3*6</td>
-    </tr>
-    <tr>
-      <td>19</td>
-      <td>361</td>
-      <td>=(3*6)+1</td>
-    </tr>
-    <tr>
-      <td>35</td>
-      <td>665</td>
-      <td>=(6*6)+5</td>
-    </tr>
-    <tr>
-      <td>36</td>
-      <td>66</td>
-      <td>=6*6</td>
-    </tr>
-    <tr>
-      <td>37</td>
-      <td>661</td>
-      <td>=(6*6)+1</td>
-    </tr>
-    <tr>
-      <td>41</td>
-      <td>665</td>
-      <td>=(6*6)+5</td>
-    </tr>
-    <tr>
-      <td>42</td>
-      <td>6606</td>
-      <td>=(6*6)+6</td>
-    </tr>
-    <tr>
-      <td>43</td>
-      <td>66061</td>
-      <td>=(6*6)+(6+1)</td>
-    </tr>
-    <tr>
-      <td>47</td>
-      <td>66065</td>
-      <td>=(6*6)+(6+5)</td>
-    </tr>
-    <tr>
-      <td>48</td>
-      <td>66026</td>
-      <td>=(6*6)+(2*6)</td>
-    </tr>
-    <tr>
-      <td>49</td>
-      <td>660261</td>
-      <td>=(6*6)+(2*6+1)</td>
-    </tr>
+        <tr>
+            <th>Earth Standard</th>
+            <th>Structure Version</th>
+            <th>Math</th>
+        </tr>
+        <tr>
+            <td>0</td>
+            <td>0</td>
+            <td>=0</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>=1</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>2</td>
+            <td>=2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>3</td>
+            <td>=3</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>4</td>
+            <td>=4</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>5</td>
+            <td>=5</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>6</td>
+            <td>=6</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>61</td>
+            <td>=6+1</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>62</td>
+            <td>=6+2</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>63</td>
+            <td>=6+3</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>64</td>
+            <td>=6+4</td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td>65</td>
+            <td>=6+5</td>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td>26</td>
+            <td>=2*6</td>
+        </tr>
+        <tr>
+            <td>13</td>
+            <td>261</td>
+            <td>=(2*6)+1</td>
+        </tr>
+        <tr>
+            <td>17</td>
+            <td>265</td>
+            <td>=(2*6)+5</td>
+        </tr>
+        <tr>
+            <td>18</td>
+            <td>36</td>
+            <td>=3*6</td>
+        </tr>
+        <tr>
+            <td>19</td>
+            <td>361</td>
+            <td>=(3*6)+1</td>
+        </tr>
+        <tr>
+            <td>35</td>
+            <td>665</td>
+            <td>=(6*6)+5</td>
+        </tr>
+        <tr>
+            <td>36</td>
+            <td>66</td>
+            <td>=6*6</td>
+        </tr>
+        <tr>
+            <td>37</td>
+            <td>661</td>
+            <td>=(6*6)+1</td>
+        </tr>
+        <tr>
+            <td>41</td>
+            <td>665</td>
+            <td>=(6*6)+5</td>
+        </tr>
+        <tr>
+            <td>42</td>
+            <td>6606</td>
+            <td>=(6*6)+6</td>
+        </tr>
+        <tr>
+            <td>43</td>
+            <td>66061</td>
+            <td>=(6*6)+(6+1)</td>
+        </tr>
+        <tr>
+            <td>47</td>
+            <td>66065</td>
+            <td>=(6*6)+(6+5)</td>
+        </tr>
+        <tr>
+            <td>48</td>
+            <td>66026</td>
+            <td>=(6*6)+(2*6)</td>
+        </tr>
+        <tr>
+            <td>49</td>
+            <td>660261</td>
+            <td>=(6*6)+(2*6+1)</td>
+        </tr>
 
-    <tr>
-      <td>71</td>
-      <td>660565</td>
-      <td>=(6*6)+(5*6+5)</td>
-    </tr>
-    <tr>
-      <td>72</td>
-      <td>266</td>
-      <td>=(2*6*6)</td>
-    </tr>
-    <tr>
-      <td>73</td>
-      <td>2661</td>
-      <td>=(2*6*6)+1</td>
-    </tr>
+        <tr>
+            <td>71</td>
+            <td>660565</td>
+            <td>=(6*6)+(5*6+5)</td>
+        </tr>
+        <tr>
+            <td>72</td>
+            <td>266</td>
+            <td>=(2*6*6)</td>
+        </tr>
+        <tr>
+            <td>73</td>
+            <td>2661</td>
+            <td>=(2*6*6)+1</td>
+        </tr>
 
-    <tr>
-      <td>215</td>
-      <td>660565</td>
-      <td>=(5*6*6)+(5*6+5)</td>
-    </tr>
-    <tr>
-      <td>216</td>
-      <td>666</td>
-      <td>=(6*6*6)</td>
-    </tr>
-    <tr>
-      <td>217</td>
-      <td>6661</td>
-      <td>=(6*6*6)+1</td>
-    </tr>
+        <tr>
+            <td>215</td>
+            <td>660565</td>
+            <td>=(5*6*6)+(5*6+5)</td>
+        </tr>
+        <tr>
+            <td>216</td>
+            <td>666</td>
+            <td>=(6*6*6)</td>
+        </tr>
+        <tr>
+            <td>217</td>
+            <td>6661</td>
+            <td>=(6*6*6)+1</td>
+        </tr>
     </table>
 
-  <div class="warning-note">
-    <strong>FIELD NOTE HIGHER NUMBERS :</strong><br>
-      There are alternates for writing higher value numbers that are also valid.  26 can be writen as 606.  The above
-      table gives the most common version of each number. Current theory is that this base six, Roman style number
-      system is used in the structure as a form of obfuscation.
-  </div>
+    <div class="warning-note">
+        <strong>FIELD NOTE HIGHER NUMBERS :</strong><br>
+        There are alternates for writing higher value numbers that are also valid. 26 can be writen as 606. The above
+        table gives the most common version of each number. Current theory is that this base six, Roman style number
+        system is used in the structure as a form of obfuscation.
+    </div>
 </div>
 <nav class="bottom-nav">
-  <div class="nav-container">
-    <a href="lore.html">Index</a>
-  </div>
+    <div class="nav-container">
+        <a href="lore.html">Index</a>
+    </div>
 </nav>
 </body>
 </html>
