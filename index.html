@@ -100,6 +100,55 @@
       color: #c084fc;
       margin-top: 0;
     }
+
+    /* New Reader Banner */
+    .new-reader-banner {
+      background-color: #13101c;
+      color: #e2e8f0;
+      padding: 30px;
+      border-radius: 8px;
+      border-left: 5px solid #b794f4; /* Lavender accent border */
+      border-right: 1px solid #2d2640;
+      border-top: 1px solid #2d2640;
+      border-bottom: 1px solid #2d2640;
+      margin-bottom: 40px;
+    }
+    .new-reader-grid {
+      display: flex;
+      align-items: stretch; /* Makes .media match the exact height of .text */
+      gap: 24px;
+      width: 100%;
+    }
+
+    .new-reader-image {
+      position: relative;
+      flex: 0 1 50vw;       /* Never wider than half the screen, allowed to shrink */
+    }
+
+    .new-reader-image img {
+      position: absolute;   /* Keeps the image from pushing the row taller */
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;  /* Scales the whole image down so nothing gets cut off */
+      object-position: right center;
+      display: block;
+    }
+
+    .new-reader-text {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .new-reader-text h2 {
+      color: #c084fc;
+      margin-top: 0;
+    }
+    .new-reader-text h3 {
+      color: #c084fc;
+      margin-top: 0;
+    }
+
     /* Buttons */
     .btn {
       display: inline-block;
@@ -136,6 +185,7 @@
      }
 
 
+
     </style>
 </head>
 <body>
@@ -164,6 +214,21 @@
     <div class="center-btn">
         <a href="https://wherethesunsetswest.substack.com/subscribe" class="btn" target="_blank"
            rel="noopener noreferrer">Sign Up</a>
+    </div>
+
+    <h2 id="new_series" class="section-title">New Readers Wanted</h2>
+    <div class="new-reader-grid">
+        <div class="new-reader-image">
+            <img src="images/tunde_cover.png" alt="Series Book 1">
+        </div>
+        <div class="new-reader-text">
+            <h2>Trading Tomorrows</h2>
+            <p>Beginning February 1, 2027</p>
+            <h2>Tunde</h2>
+            <p>A burnt out office worker hears the call of adventure. He trades his life savings for a vacation
+                package to the colony at Sigma Draconis.</p>
+            <a href="https://www.royalroad.com/profile/352302" class="btn">Read on Royal Road</a>
+        </div>
     </div>
     <h2 id="books" class="section-title">Featured Works</h2>
     <div class="book-grid">
@@ -197,7 +262,6 @@
             <a href="lore.html" class="btn btn-lore">Documentation</a>
         </div>
     </div>
-
 
 
 </div>
