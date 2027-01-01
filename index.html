@@ -113,11 +113,17 @@
       border-bottom: 1px solid #2d2640;
       margin-bottom: 40px;
     }
+
     .new-reader-grid {
-      display: flex;
-      align-items: stretch; /* Makes .media match the exact height of .text */
-      gap: 24px;
-      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-bottom: 40px;
+    }
+
+    .new-book-card {
+      padding: 20px;
+      text-align: center;
     }
 
     .new-reader-image {
@@ -126,13 +132,10 @@
     }
 
     .new-reader-image img {
-      position: absolute;   /* Keeps the image from pushing the row taller */
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;  /* Scales the whole image down so nothing gets cut off */
-      object-position: right center;
-      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
     }
 
     .new-reader-text {
@@ -218,10 +221,10 @@
 
     <h2 id="new_series" class="section-title">New Readers Wanted</h2>
     <div class="new-reader-grid">
-        <div class="new-reader-image">
+        <div class="new-reader-image new-book-card">
             <img src="images/tunde_cover.png" alt="Series Book 1">
         </div>
-        <div class="new-reader-text">
+        <div class="new-reader-text new-book-card">
             <h2>Trading Tomorrows</h2>
             <p>Beginning February 1, 2027</p>
             <h2>Tunde</h2>
